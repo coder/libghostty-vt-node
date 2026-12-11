@@ -71,7 +71,7 @@
   },
   "devDependencies": {
     "@types/node": "^25.0.0",
-    "node-gyp": "^12.1.0",
+    "node-gyp": "^13.2.0",
     "prebuildify": "^6.0.1",
     "tsx": "^4.20.6",
     "typescript": "^5.9.3",
